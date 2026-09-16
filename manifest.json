@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Enable Copy Paste - SIMGOS",
+  "version": "1.0",
+  "description": "Mengaktifkan kembali copy, cut, paste, dan seleksi teks yang diblokir di aplikasi SIMpel/SIMGOS. Bisa dinyalakan/dimatikan lewat popup.",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "host_permissions": ["http://10.53.7.201/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://10.53.7.201/apps/SIMpel/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Enable Copy Paste - SIMGOS"
+  }
+}
